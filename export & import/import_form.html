@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import Email List (CSV)</title>
+    <link rel="stylesheet" href="import.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Import Email List from CSV</h2>
+        <form action="import_process.php" method="POST" enctype="multipart/form-data">
+            <label for="csv_file">Select CSV File:</label>
+            <input type="file" name="csv_file" id="csv_file" accept=".csv" required>
+            <button type="submit" name="import_data">Start Import</button>
+        </form>
+    </div>
+</body>
+</html>

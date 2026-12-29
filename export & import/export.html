@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Export Email List</title>
+    <link rel="stylesheet" href="export.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Export Email List</h2>
+        <form action="export.php" method="POST">
+            <label for="export_format">Choose Export Format:</label>
+            <select name="export_format" id="export_format" required>
+                <option value="csv">CSV</option>
+                <option value="excel">Excel (.xlsx)</option>
+            </select>
+            <button type="submit" name="export_data">Start Export</button>
+        </form>
+    </div>
+</body>
+</html>

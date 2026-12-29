@@ -1,0 +1,119 @@
+
+:root {
+  --bg: #0f0f11;          /* main background */
+  --panel: #191b1f;       /* card/table background */
+  --text: #006de9;        /* main text */
+  --muted: #9aa0a6;       /* sub text */
+  --accent: #4d9fff;      /* blue accent */
+  --danger: #ff6b81;      /* soft red */
+  --radius: 10px;
+}
+
+/* Page */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  background: #181a1e !important;
+  border-bottom: 1px solid #2a2d33;
+}
+
+.navbar .navbar-brand {
+  color: var(--text) !important;
+  font-weight: 700;
+}
+
+.navbar .nav-link {
+  color: var(--muted) !important;
+  margin-right: 8px;
+}
+.navbar .nav-link:hover {
+  color: var(--accent) !important;
+}
+
+/* Cards */
+.card-custom {
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 20px;
+  border: 1px solid #2b2c31;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+}
+
+/* table */
+
+.table {
+  background: transparent !important;
+  color: #fff !important;
+}
+
+/* Header */
+.table thead th {
+  background: #222 !important;
+  color: #4da3ff !important; 
+  border-bottom: 1px solid #333 !important;
+}
+
+/* Rows */
+.table tbody tr {
+  background: #181818 !important;
+}
+
+/* Hover */
+.table tbody tr:hover {
+  background: #222 !important;
+}
+
+/* Cells */
+.table td {
+  color: var(--accent) !important;
+}
+
+
+
+/* Buttons */
+.btn {
+  border-radius: var(--radius);
+  padding: 7px 14px;
+  font-size: 0.9rem;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #000;
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #000;
+}
+
+.btn-secondary {
+  background: #2b2d33;
+  color: var(--text);
+}
+
+/* Forms */
+.form-control,
+.form-select {
+  background: #1a1c20;
+  border: 1px solid #303238;
+  color: var(--text);
+  border-radius: var(--radius);
+}
+
+.form-control::placeholder {
+  color: #747474;
+}
+
+.form-check-input {
+  background: #333;
+  border: none;
+}
